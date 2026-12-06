@@ -1,0 +1,8 @@
+{
+  "name": "SpecFrame",
+  "description": "Architectural door hardware specification tool with drag-and-drop configurator, live elevation visualizer, and PDF/Excel schedule exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
